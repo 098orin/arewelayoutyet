@@ -1,0 +1,20 @@
+# Input
+Width(Pixels(1000)).Height(Pixels(800)).Horizontal()
+{
+    Repeat(100)
+    {
+        Width(Percentage(10)).Height(Pixels(800)).Vertical()
+        {
+            Repeat(10)
+            {
+                Width(Pixels(100)).Height(Percentage(10)).Horizontal()
+                {
+                    Repeat(10)
+                    {
+                        Width(Pixels(10)).Height(Pixels(80)) {}
+                    }
+                }
+            }
+        }
+    }
+}

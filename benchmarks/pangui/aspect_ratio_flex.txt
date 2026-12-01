@@ -1,0 +1,12 @@
+# Input
+Width(Pixels(1000)).Height(Pixels(600)).Vertical()
+{
+    Repeat(1000)
+    {
+        Width(Pixels(200)).Height(Ratio(0.5)).Horizontal()
+        {
+            Width(Fit).Height(Fit) {}
+            Width(Fit).Height(Fit) {}
+        }
+    }
+}
